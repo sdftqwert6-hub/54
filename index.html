@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Чайная «Пятый лист»</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="logo">Пятый лист</h1>
+        <nav class="nav">
+            <a href="#menu">Меню</a>
+            <a href="#about">О нас</a>
+            <button id="theme-toggle" type="button">Тёмная тема</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Чай, который хочется заваривать медленно</h2>
+            <p>
+                Собираем листовой чай небольшими партиями и подаём его так, как принято в тех местах, где он вырос.
+            </p>
+            <a class="button" href="#menu">Выбрать чай</a>
+        </section>
+
+        <section id="menu" class="menu">
+            <h2>Меню</h2>
+            <div class="filters" id="filters">
+                <button class="filter active" data-category="all">
+                        Всё
+                    </button>
+                <button class="filter" data-category="green">Зелёный</button>
+                <button class="filter" data-category="black">Чёрный</button>
+                <button class="filter" data-category="herbal">Травяной</button>
+            </div>
+
+            <ul class="cards" id="cards">
+                <li class="card" data-category="green" data-price="350">
+                    <h3>Сенча</h3>
+                    <p>Свежий, чуть травянистый вкус.</p>
+                    <span class="price">350 ₽</span>
+                    <button class="add" type="button">В заказ</button>
+                </li>
+                <li class="card" data-category="black" data-price="320">
+                    <h3>Ассам</h3>
+                    <p>Плотный, с солодовой сладостью.</p>
+                    <span class="price">320 ₽</span>
+                    <button class="add" type="button">В заказ</button>
+                </li>
+                <li class="card" data-category="herbal" data-price="290">
+                    <h3>Мята и мелисса</h3>
+                    <p>Без кофеина, подходит на вечер.</p>
+                    <span class="price">290 ₽</span>
+                    <button class="add" type="button">В заказ</button>
+                </li>
+                <li class="card" data-category="green" data-price="410">
+                    <h3>Жасминовый</h3>
+                    <p>Зелёный чай с цветами жасмина.</p>
+                    <span class="price">410 ₽</span>
+                    <button class="add" type="button">В заказ</button>
+                </li>
+            </ul>
+
+            <p class="order" id="order">Заказ пуст</p>
+        </section>
+
+        <section id="about" class="about">
+            <h2>О нас</h2>
+            <p>
+                Мы работаем с 2019 года. Каждую партию пробуем сами, прежде чем она попадёт в меню.
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">© 2026 Чайная «Пятый лист»</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
