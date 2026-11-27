@@ -17,7 +17,8 @@ filters.addEventListener('click', (event) => {
 
     const category = button.dataset.category;
     cards.forEach((card) => {
-        const visible = category === 'all' || card.dataset.category === category;
+        const visible =
+            category === 'all' || card.dataset.category === category;
         card.classList.toggle('hidden', !visible);
     });
 });
